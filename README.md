@@ -7,7 +7,7 @@ shares it with anyone who needs to check it, and that person can verify it witho
 This was my first verifiable-credentials project. Its successor, the
 [VeriTrust Issuer Portal](https://github.com/sophialiuhk2007/credo-project-v2), generalizes it to any
 credential type, adds selective disclosure and Apple Wallet support, and has a companion
-[mobile wallet](https://github.com/sophialiuhk2007/AwesomeProject).
+[mobile wallet](https://github.com/sophialiuhk2007/veritrust-wallet).
 
 ## The three roles
 
